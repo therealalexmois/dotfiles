@@ -4,6 +4,7 @@ advanced-evaluation
 adversarial-advisor
 agent-instruction
 anthropic-skill-creator
+authoring
 api-design-reviewer
 api-designer
 api-test-suite-builder
@@ -32,7 +33,6 @@ data-quality-auditor
 database-designer
 dispatching-parallel-agents
 distill-thoughts
-draft-in-alex-style
 env-secrets-manager
 error-handling-patterns
 evaluation
@@ -87,7 +87,6 @@ python-type-safety
 redis-best-practices
 review-openspec-change
 review-session
-rfc-authoring
 runbook-generator
 security-guidance
 select-reasoning-effort
@@ -102,7 +101,4 @@ tool-design
 uml
 uv-package-manager
 workflow-builder
-writing
 writing-plans
-writing-technical-documentation
-writing-technical-marketing-content

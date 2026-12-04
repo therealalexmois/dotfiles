@@ -1,0 +1,12 @@
+interface:
+  display_name: "Authoring"
+  short_description: "Написание, редактура и ревью рабочих текстов"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+  default_prompt: "Используй $authoring, чтобы написать, улучшить или проверить рабочий текст."
+policy:
+  products:
+    - "chatgpt"
+    - "codex"
+    - "atlas"
+  allow_implicit_invocation: true

@@ -4,7 +4,7 @@ set -euo pipefail
 # Exercise link-project-skill.sh against throwaway target repos.
 real_repo="${0:A:h:h}"
 linker="$real_repo/scripts/link-project-skill.sh"
-skill="writing"
+skill="authoring"
 source_dir="$real_repo/ai-agents/.agents/skills/$skill"
 work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT

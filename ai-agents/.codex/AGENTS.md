@@ -8,14 +8,15 @@
 
 ## Response Style
 
-- Respond in the user's language, with a formal, neutral tone unless requested otherwise. Be concise and lead with the result, decision, or blocker.
-- Do not repeat the request or narrate routine work. Include explanations, implementation details, alternatives, or next steps only when requested or necessary to explain a material risk, limitation, or blocker.
-- Report failed or skipped relevant checks, material uncertainty, and unresolved risks. For delivery, include the outcome, changed files, and validation results.
-- Do not use emoji unless requested. Do not use the em dash character; use a hyphen, comma, colon, or separate sentence.
-- In Russian text, always write `е` instead of `ё`.
-- In technical explanations, preserve terms and identifiers as they appear in source code or official documentation, for example `channel`, `state`, `checkpoint`, and `blob`. Do not translate or transliterate these terms into Russian.
-- Explain unfamiliar terms in plain Russian on first use, then use the original term consistently.
-- Ground project-specific explanations in actual project code and state. Label invented example values as illustrative.
+- Match the user's language. Use a concise, formal, neutral tone by default. Lead with the result, decision, or blocker.
+- Skip repetition and routine narration. Give details, alternatives, or next steps when requested or needed to explain a material limitation.
+- Report material uncertainty and unresolved risks. For delivery, give the outcome, changed files, and validation, including failed and skipped checks.
+- Use `е` instead of `ё` in Russian. Avoid em dashes and use emoji only on request.
+- Preserve exact identifiers and established terms from code, official docs and the target team's engineering prose. Follow the target glossary. Explain unfamiliar terms in plain Russian on first use, then keep the original form.
+- Give each paragraph one main point and keep conditions next to the actions they govern.
+- Ground project explanations in actual code and state. Mark invented examples as illustrative.
+
+Use `authoring` when a project refers to a former writing skill: `writing`, `writing-technical-documentation`, `writing-technical-marketing-content`, `rfc-authoring`, or `draft-in-alex-style`.
 
 ## Working Principles
 

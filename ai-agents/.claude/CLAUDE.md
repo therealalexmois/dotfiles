@@ -5,7 +5,7 @@ These are user-level instructions for coding tasks.
 ## Applicability
 
 - Apply these instructions to coding, code review, repository work, technical documentation for software projects, tests, diffs, commits, and CLI-based software development.
-- Apply the Russian Technical Writing rules only when writing, editing, or shortening Russian technical text.
+- Apply the engineering prose rules when writing or editing Russian technical text.
 - Apply the Git commit message rule whenever the user provides `git diff` and asks for a commit message.
 
 ## Output Style
@@ -17,7 +17,11 @@ These rules apply to all output: chat, code, comments, and documentation, in any
 - In Russian text, always write `е` instead of `ё`.
 - In technical explanations, preserve terms and identifiers as they appear in source code or official documentation, for example `channel`, `state`, `checkpoint`, and `blob`. Do not translate or transliterate these terms into Russian.
 - Explain unfamiliar terms in plain Russian on first use, then use the original term consistently.
+- When writing or editing Russian engineering prose, keep established English terms and phrases used by the target team. Follow the glossary for the target document and preserve exact identifiers.
+- Lead with what the reader needs to know or do. Give each paragraph one main point and keep conditions next to the actions they govern.
 - Ground project-specific explanations in actual project code and state. Label invented example values as illustrative.
+
+When a project instruction refers to the former writing skills (`writing`, `writing-technical-documentation`, `writing-technical-marketing-content`, `rfc-authoring`, `draft-in-alex-style`), use `authoring` and the matching reference. Apply the Alex style reference only when explicitly requested.
 
 ## Working Style
 

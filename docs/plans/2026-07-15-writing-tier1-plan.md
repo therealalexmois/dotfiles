@@ -1,7 +1,7 @@
 # Tier 1 Rules Engine Implementation Plan
 
 План от 2026-07-15. Примеры показывают предложенную реализацию.
-Текущий контракт: [skill writing](../../ai-agents/.agents/skills/writing/SKILL.md).
+Действующий контракт линтера описан в [authoring](../../ai-agents/.agents/skills/authoring/SKILL.md). Ниже сохранен исходный план для `writing`.
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use subagent-driven-development or
 > executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`)

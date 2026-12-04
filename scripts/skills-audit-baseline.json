@@ -100,6 +100,16 @@
   }
  },
  {
+  "skill": "authoring",
+  "verdict": "PASS",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "info": 0,
+   "total": 0
+  }
+ },
+ {
   "skill": "autoresearch-agent",
   "verdict": "PASS",
   "counts": {
@@ -331,16 +341,6 @@
  },
  {
   "skill": "distill-thoughts",
-  "verdict": "PASS",
-  "counts": {
-   "critical": 0,
-   "high": 0,
-   "info": 0,
-   "total": 0
-  }
- },
- {
-  "skill": "draft-in-alex-style",
   "verdict": "PASS",
   "counts": {
    "critical": 0,
@@ -840,16 +840,6 @@
   }
  },
  {
-  "skill": "rfc-authoring",
-  "verdict": "PASS",
-  "counts": {
-   "critical": 0,
-   "high": 0,
-   "info": 0,
-   "total": 0
-  }
- },
- {
   "skill": "runbook-generator",
   "verdict": "PASS",
   "counts": {
@@ -1050,37 +1040,7 @@
   }
  },
  {
-  "skill": "writing",
-  "verdict": "PASS",
-  "counts": {
-   "critical": 0,
-   "high": 0,
-   "info": 0,
-   "total": 0
-  }
- },
- {
   "skill": "writing-plans",
-  "verdict": "PASS",
-  "counts": {
-   "critical": 0,
-   "high": 0,
-   "info": 0,
-   "total": 0
-  }
- },
- {
-  "skill": "writing-technical-documentation",
-  "verdict": "PASS",
-  "counts": {
-   "critical": 0,
-   "high": 0,
-   "info": 0,
-   "total": 0
-  }
- },
- {
-  "skill": "writing-technical-marketing-content",
   "verdict": "PASS",
   "counts": {
    "critical": 0,

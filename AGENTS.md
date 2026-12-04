@@ -342,13 +342,14 @@ Keep the manual-only policies in sync:
 Link bundled files relative to the skill root, one level deep: `references/tests.md`.
 `tessl review` cannot see a reference placed next to `SKILL.md`; it reports that link missing.
 
-Naming convention for first-party skills: the directory name and the `name:` field in
-`SKILL.md` frontmatter must carry a domain prefix:
+Naming convention for first-party skills: use the applicable domain name or prefix
+in both the directory name and the `name:` field in `SKILL.md` frontmatter:
 
-| Prefix | Domain |
+| Name or prefix | Domain |
 | --- | --- |
 | `work-` | planning, reflection, and work processes |
-| `writing` / `writing-` | Russian writing, text editing, and long-form documents (technical documentation, marketing content, plans) |
+| `authoring` | Writing, editing and reviewing Russian work and engineering texts |
+| `writing-` | Specialized writing processes, such as implementation planning |
 | `anthropic-` | skills imported from or based on Anthropic workflows |
 | `python-` | Python coding conventions |
 | `jira-` | Jira workflows |
@@ -372,9 +373,9 @@ skill's `disable-model-invocation` frontmatter; neither value guarantees runtime
 
 | Trigger | Skill | Auto |
 | --- | --- | --- |
-| write or edit general Russian text, or make language-only edits to a document fragment | `writing` | yes |
-| write in Alex's style when explicitly requested, alongside the task-specific skill | `draft-in-alex-style` | yes |
-| distill raw thoughts or a voice-to-text transcript into clear text | `distill-thoughts` | yes |
+| write, edit, or review Russian work messages, technical docs, RFCs, ADRs, or product copy | `authoring` | yes |
+| write or edit text in Alex's style when explicitly requested | `authoring` with `references/alex-style.md` | yes |
+| extract the user's own ideas from rambling speech, transcripts, or raw notes | `distill-thoughts` | yes |
 | write a plan or design document | `writing-plans` | yes |
 | Python code, docstrings, tests | `python-code-style` | yes |
 | compare Python idioms or consult worked examples, explicitly | `python-patterns` | manual |
@@ -407,9 +408,6 @@ skill's `disable-model-invocation` frontmatter; neither value guarantees runtime
 | tech debt audit | `tech-debt-tracker` | manual |
 | generate a runbook | `runbook-generator` | manual |
 | audit and trim repository docs, AGENTS.md, rules, skills, prompts | `audit-repository-documentation` | yes |
-| write, edit, or review technical documentation (tutorial, how-to, reference, API/CLI, troubleshooting, README, runbook) | `writing-technical-documentation` | yes |
-| plan, write, edit, or review technical marketing content (blog post, case study, white paper, landing page, announcement) | `writing-technical-marketing-content` | yes |
-| create or substantially restructure an RFC or ADR from source material | `rfc-authoring` | yes |
 | formulate, verify, or re-assess hypotheses and report on them (reviews, RFC, experiment plans, goals) | `hypothesis` | yes |
 | create or quickly refine a one-off task prompt for a capable model | `create-prompt` | yes |
 | design a reusable, system, or production-model prompt | `prompt-design` | yes |
