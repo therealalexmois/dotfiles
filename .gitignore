@@ -22,6 +22,9 @@ lazygit
 # openspec: config.json contains anonymousId (telemetry fingerprint) and runtime state
 openspec/config.json
 
+# Harbor: per-installation telemetry identifier
+/harbor/telemetry_id
+
 # GitHub CLI: hosts.yml holds auth tokens, config is machine state
 gh/
 
