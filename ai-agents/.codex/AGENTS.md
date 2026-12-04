@@ -41,6 +41,8 @@
 
 - Do not run tests or checks when the user explicitly forbids them.
 - Add or update tests when existing coverage is insufficient to verify correctness.
+- If a code change depends on state from a previous execution, define before editing what must survive continuation and what must remain independent for a new operation.
+  Exercise the relevant transition through the normal entry point. If the continuation and new operation can affect each other, verify their observable outcomes in one regression scenario.
 - Do not mask production defects or suppress lint, type-check, or validation failures without a narrow documented reason.
 - Do not invent commands or claim checks that were not run. If a relevant check cannot run, state why.
 - Do not treat a pre-existing unrelated failure as caused by the current change.
