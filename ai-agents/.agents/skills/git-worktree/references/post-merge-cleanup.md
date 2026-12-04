@@ -30,9 +30,9 @@ Dirty task-worktree или известные local-only commits блокиру�
 1. Прочитать `git worktree list --porcelain` и выбрать только task-worktree и worktree base branch.
 2. Проверить branch и `git status --porcelain=v1 -uall` task-worktree.
 3. Сохранить task branch HEAD.
-4. Если upstream-ref task branch еще есть локально, сохранить число local-only commits:
-   `git rev-list --count <upstream>..<branch>`. Сделать это до `fetch --prune`: хостинг обычно удаляет
-   source branch при merge, и prune уберет ее ref вместе с доказательством.
+4. Если upstream-ref task branch еще есть локально, сохранить его SHA и число локальных коммитов
+   вне upstream: `git rev-list --count <upstream>..<branch>`. Сделать это до `fetch --prune`: хостинг
+   обычно удаляет source branch при merge, и prune уберет ее ref вместе с доказательством.
 5. Проверить, можно ли fast-forward base branch без reset или rebase.
 
 Не читать status других worktrees. Не обращаться к GitLab/GitHub только для повторной проверки явного сообщения пользователя о merge.
@@ -46,24 +46,29 @@ Dirty task-worktree или известные local-only commits блокиру�
    - если она checked out в чистой worktree, выполнить `git merge --ff-only <remote>/<base>`;
    - если она нигде не checked out и local ref является ancestor upstream, обновить local ref до upstream;
    - если worktree dirty или branch diverged, пропустить sync без изменения ее состояния.
-3. Удалить exact task-worktree через `git worktree remove <exact-path>` без `--force`.
-4. Удалить exact local task branch через `git branch -d <branch>`. После squash- или rebase-merge `-d`
-   может отказать: коммиты ветки могут не быть предками base. При настроенном и доступном upstream
-   Git проверяет достижимость в нем, поэтому `-d` может успешно удалить ветку, даже если ее HEAD
-   не является предком base. Успех `-d` сам по себе не подтверждает merge PR/MR.
-   См. [git-branch: --delete](https://git-scm.com/docs/git-branch#Documentation/git-branch.txt--d).
-5. Если `-d` отклоняет ветку из-за ancestry, использовать `git branch -D <branch>` только когда:
-   - пользователь явно подтвердил merge;
-   - удалена именно выбранная clean task-worktree;
-   - branch HEAD совпадает с сохраненным recovery SHA;
-   - local-only commits отсутствуют по одному из доказательств:
-     - в Round 1 upstream-ref был доступен и `git rev-list --count <upstream>..<branch>` дал `0`;
-     - upstream-ref уже удален, а branch HEAD совпадает с head SHA влитого PR/MR по данным хостинга:
-       `gh pr view <branch> --json state,headRefOid` (state `MERGED`) или
-       `glab mr view <branch> -F json` (state `merged`, поле `sha`).
+3. До удаления task-worktree подтвердить, что работа сохранена. Достаточно одного доказательства:
+   - локальный HEAD ветки входит в историю целевой ветки;
+   - в Round 1 upstream-ref был доступен и `git rev-list --count <upstream>..<branch>` дал `0`;
+   - локальный HEAD совпадает с head влитого PR/MR по данным хостинга. Для GitHub проверь
+     `gh pr view <branch> --json state,headRefOid` (state `MERGED`), для GitLab
+     `glab mr view <branch> -F json` (state `merged`, поле `sha`);
+   - после серверного rebase установи точные границы полных локальной и влитой серий по их base и head.
+     В `git range-diff <local-base>..<local-head> <merged-base>..<merged-head>` все пары должны иметь
+     статус `=`, без измененных, пропущенных или дополнительных коммитов. Подтверди, что head влитой
+     серии входит в историю целевой ветки. После squash-merge вместо проверки ancestry сверь дерево
+     этого head с деревом соответствующего squash-коммита в целевой ветке.
+     Одного кода возврата `git range-diff` недостаточно.
 
-   Если ни одно доказательство недоступно, оставить ветку, назвать причину и recovery SHA. Запрос к
-   хостингу здесь нужен ради head SHA, а не для повторной проверки слов пользователя о merge.
+   Если доказательств нет или сравнение неоднозначно, сохранить worktree и локальную ветку,
+   назвать причину и recovery SHA. Запрашивать данные хостинга только для установления head или
+   границ серии. Уже выполненный fast-forward не откатывать.
+4. Сверить branch HEAD с recovery SHA и удалить exact task-worktree через `git worktree remove <exact-path>` без `--force`.
+5. Удалить exact local task branch через `git branch -d <branch>`. Git может сверить достижимость
+   через upstream, а после squash- или rebase-merge может отказать из-за ancestry.
+   Если отказ только из-за ancestry, использовать `git branch -D <branch>` при выполнении всех условий:
+   пользователь явно подтвердил merge, clean task-worktree удалена, branch HEAD по-прежнему совпадает
+   с recovery SHA и доказательство из шага 3 относится к этому SHA.
+   См. [git-branch: --delete](https://git-scm.com/docs/git-branch#Documentation/git-branch.txt--d).
 6. Выполнить `git worktree prune` только если target directory уже отсутствовал или Git оставил stale registration.
 7. В том же вызове проверить:
    - target path и registration отсутствуют;
@@ -71,7 +76,7 @@ Dirty task-worktree или известные local-only commits блокиру�
    - base branch совпадает с upstream, если sync не был пропущен;
    - status base worktree не получил изменений от cleanup.
 
-Дополнительный tool round допустим только после фактической ошибки. Диагностировать только упавший шаг.
+Дополнительный tool round допустим для получения доказательства из шага 3 или после фактической ошибки. Диагностировать только упавший шаг.
 
 ## Boundaries
 
