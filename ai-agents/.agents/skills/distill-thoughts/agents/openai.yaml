@@ -1,8 +1,8 @@
 interface:
   display_name: Distill Thoughts
-  short_description: Turn raw thoughts into clear, concise text
-  default_prompt: Use $distill-thoughts to turn this raw transcript into clear, concise
-    text without adding meaning.
+  short_description: Extract my ideas from raw notes or speech
+  default_prompt: Use $distill-thoughts to formulate the main idea in my transcript
+    and preserve my qualifications.
 policy:
   products:
   - chatgpt
