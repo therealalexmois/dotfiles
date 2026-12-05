@@ -1,0 +1,3 @@
+interface:
+  display_name: "Repository Documentation Audit"
+  short_description: "Аудит документации и инструкций репозитория"

@@ -1,2 +1,6 @@
+interface:
+  display_name: "Tool Design"
+  short_description: "Проектирование контрактов инструментов агента"
+
 policy:
   allow_implicit_invocation: false

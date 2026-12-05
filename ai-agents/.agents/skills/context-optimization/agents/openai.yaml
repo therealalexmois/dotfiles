@@ -1,2 +1,6 @@
+interface:
+  display_name: "Context Optimization"
+  short_description: "Оптимизация использования контекста LLM"
+
 policy:
   allow_implicit_invocation: false

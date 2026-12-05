@@ -1,2 +1,6 @@
+interface:
+  display_name: "arXiv Doc Builder"
+  short_description: "Подготовка заметок по статьям arXiv"
+
 policy:
   allow_implicit_invocation: false

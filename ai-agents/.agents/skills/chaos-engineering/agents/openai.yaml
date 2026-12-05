@@ -1,2 +1,6 @@
+interface:
+  display_name: "Chaos Engineering"
+  short_description: "Планирование контролируемых тестов устойчивости"
+
 policy:
   allow_implicit_invocation: false

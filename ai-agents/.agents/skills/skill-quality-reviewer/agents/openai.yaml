@@ -1,2 +1,6 @@
+interface:
+  display_name: "Skill Quality Reviewer"
+  short_description: "Ревью качества и предсказуемости skills"
+
 policy:
   allow_implicit_invocation: false

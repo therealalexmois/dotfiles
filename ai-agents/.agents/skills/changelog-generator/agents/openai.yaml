@@ -1,2 +1,6 @@
+interface:
+  display_name: "Changelog Generator"
+  short_description: "Подготовка release notes по истории Git"
+
 policy:
   allow_implicit_invocation: false

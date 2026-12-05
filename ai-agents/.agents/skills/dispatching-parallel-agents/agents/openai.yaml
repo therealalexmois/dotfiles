@@ -1,0 +1,3 @@
+interface:
+  display_name: "Dispatching Parallel Agents"
+  short_description: "Распределение независимых задач между агентами"

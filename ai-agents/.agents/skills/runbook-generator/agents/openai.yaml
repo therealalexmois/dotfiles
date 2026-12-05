@@ -1,2 +1,6 @@
+interface:
+  display_name: "Runbook Generator"
+  short_description: "Подготовка эксплуатационных инструкций"
+
 policy:
   allow_implicit_invocation: false

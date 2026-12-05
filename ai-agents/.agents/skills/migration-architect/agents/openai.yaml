@@ -1,2 +1,6 @@
+interface:
+  display_name: "Migration Architect"
+  short_description: "Планирование миграций и стратегии отката"
+
 policy:
   allow_implicit_invocation: false

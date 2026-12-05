@@ -1,2 +1,6 @@
+interface:
+  display_name: "Tech Debt Tracker"
+  short_description: "Выявление и приоритизация технического долга"
+
 policy:
   allow_implicit_invocation: false

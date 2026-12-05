@@ -1,2 +1,6 @@
+interface:
+  display_name: "GitHub Actions Templates"
+  short_description: "Шаблоны рабочих процессов GitHub Actions"
+
 policy:
   allow_implicit_invocation: false

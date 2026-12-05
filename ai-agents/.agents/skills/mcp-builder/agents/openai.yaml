@@ -1,2 +1,6 @@
+interface:
+  display_name: "MCP Builder"
+  short_description: "Проектирование MCP-серверов для сервисов"
+
 policy:
   allow_implicit_invocation: false

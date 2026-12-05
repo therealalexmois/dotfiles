@@ -1,0 +1,3 @@
+interface:
+  display_name: "Skill Parameter Auditor"
+  short_description: "Проверка параметризации и жестких значений"

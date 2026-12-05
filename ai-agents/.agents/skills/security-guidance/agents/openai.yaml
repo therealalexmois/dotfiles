@@ -1,0 +1,3 @@
+interface:
+  display_name: "Security Guidance"
+  short_description: "Проверка безопасности изменений в коде"

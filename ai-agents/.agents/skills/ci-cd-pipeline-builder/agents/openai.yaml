@@ -1,2 +1,6 @@
+interface:
+  display_name: "CI/CD Pipeline Builder"
+  short_description: "Настройка сборки, тестирования и доставки"
+
 policy:
   allow_implicit_invocation: false

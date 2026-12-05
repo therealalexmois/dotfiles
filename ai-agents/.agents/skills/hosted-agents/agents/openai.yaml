@@ -1,2 +1,6 @@
+interface:
+  display_name: "Hosted Agents"
+  short_description: "Проектирование инфраструктуры фоновых агентов"
+
 policy:
   allow_implicit_invocation: false

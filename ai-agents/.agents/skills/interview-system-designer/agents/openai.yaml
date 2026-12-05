@@ -1,2 +1,6 @@
+interface:
+  display_name: "Interview System Designer"
+  short_description: "Проектирование процесса найма и интервью"
+
 policy:
   allow_implicit_invocation: false

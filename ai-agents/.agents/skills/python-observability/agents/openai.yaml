@@ -1,0 +1,3 @@
+interface:
+  display_name: "Python Observability"
+  short_description: "Логирование, метрики и трассировка в Python"

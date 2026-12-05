@@ -1,2 +1,6 @@
+interface:
+  display_name: "Call Tracer"
+  short_description: "Визуализация цепочек вызовов функций"
+
 policy:
   allow_implicit_invocation: false

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Prompt Design"
+  short_description: "Проектирование и ревью переиспользуемых промптов"

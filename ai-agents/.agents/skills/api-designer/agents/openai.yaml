@@ -1,2 +1,6 @@
+interface:
+  display_name: "API Designer"
+  short_description: "Проектирование REST и GraphQL API"
+
 policy:
   allow_implicit_invocation: false

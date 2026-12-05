@@ -1,2 +1,6 @@
+interface:
+  display_name: "Skill Tester"
+  short_description: "Проверка структуры и скриптов пакета skill"
+
 policy:
   allow_implicit_invocation: false

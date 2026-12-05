@@ -1,2 +1,6 @@
+interface:
+  display_name: "Context Degradation"
+  short_description: "Диагностика снижения качества контекста"
+
 policy:
   allow_implicit_invocation: false

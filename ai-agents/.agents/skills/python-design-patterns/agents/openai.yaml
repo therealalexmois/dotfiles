@@ -1,0 +1,3 @@
+interface:
+  display_name: "Python Design Patterns"
+  short_description: "Паттерны проектирования и рефакторинг Python"

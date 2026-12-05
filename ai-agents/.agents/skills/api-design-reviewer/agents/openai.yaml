@@ -1,2 +1,6 @@
+interface:
+  display_name: "API Design Reviewer"
+  short_description: "Ревью контрактов и совместимости REST API"
+
 policy:
   allow_implicit_invocation: false

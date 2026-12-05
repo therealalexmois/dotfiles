@@ -1,2 +1,6 @@
+interface:
+  display_name: "FastAPI Python"
+  short_description: "Разработка API на Python с FastAPI"
+
 policy:
   allow_implicit_invocation: false

@@ -1,2 +1,6 @@
+interface:
+  display_name: "Analytics Tracking"
+  short_description: "Настройка и аудит отслеживания аналитики"
+
 policy:
   allow_implicit_invocation: false

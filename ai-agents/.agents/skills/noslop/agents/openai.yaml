@@ -1,2 +1,6 @@
+interface:
+  display_name: "No Slop"
+  short_description: "Редактура и улучшение качества материалов"
+
 policy:
   allow_implicit_invocation: false

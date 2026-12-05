@@ -1,2 +1,6 @@
+interface:
+  display_name: "Multi-Agent Patterns"
+  short_description: "Паттерны координации нескольких агентов"
+
 policy:
   allow_implicit_invocation: false

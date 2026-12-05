@@ -1,2 +1,6 @@
+interface:
+  display_name: "Mermaid Diagram"
+  short_description: "Создание диаграмм в формате Mermaid"
+
 policy:
   allow_implicit_invocation: false

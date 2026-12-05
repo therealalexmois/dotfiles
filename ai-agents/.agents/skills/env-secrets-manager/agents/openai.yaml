@@ -1,2 +1,6 @@
+interface:
+  display_name: "Environment Secrets Manager"
+  short_description: "Безопасное управление переменными и секретами"
+
 policy:
   allow_implicit_invocation: false

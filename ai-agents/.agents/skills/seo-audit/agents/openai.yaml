@@ -1,2 +1,6 @@
+interface:
+  display_name: "SEO Audit"
+  short_description: "Технический аудит поисковой оптимизации"
+
 policy:
   allow_implicit_invocation: false

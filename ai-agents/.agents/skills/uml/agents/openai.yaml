@@ -1,0 +1,3 @@
+interface:
+  display_name: "UML"
+  short_description: "Моделирование систем диаграммами PlantUML"

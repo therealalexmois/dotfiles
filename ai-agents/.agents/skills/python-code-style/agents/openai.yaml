@@ -1,0 +1,3 @@
+interface:
+  display_name: "Python Code Style"
+  short_description: "Стиль Python-кода, docstrings и тестов"

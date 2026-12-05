@@ -1,2 +1,6 @@
+interface:
+  display_name: "arXiv Search"
+  short_description: "Поиск научных публикаций в arXiv"
+
 policy:
   allow_implicit_invocation: false

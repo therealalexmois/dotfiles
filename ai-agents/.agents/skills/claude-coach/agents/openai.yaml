@@ -1,2 +1,6 @@
+interface:
+  display_name: "Claude Coach"
+  short_description: "Обучение эффективной работе с Claude Code"
+
 policy:
   allow_implicit_invocation: false

@@ -1,2 +1,6 @@
+interface:
+  display_name: "Agent Evaluation"
+  short_description: "Оценка качества агентов и регрессионные проверки"
+
 policy:
   allow_implicit_invocation: false

@@ -1,2 +1,6 @@
+interface:
+  display_name: "Customer Research"
+  short_description: "Исследование потребностей и отзывов клиентов"
+
 policy:
   allow_implicit_invocation: false

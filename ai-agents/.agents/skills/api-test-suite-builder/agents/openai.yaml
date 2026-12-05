@@ -1,2 +1,6 @@
+interface:
+  display_name: "API Test Suite Builder"
+  short_description: "Создание интеграционных и контрактных тестов API"
+
 policy:
   allow_implicit_invocation: false

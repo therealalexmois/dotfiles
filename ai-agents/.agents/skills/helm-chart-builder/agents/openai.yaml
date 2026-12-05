@@ -1,2 +1,6 @@
+interface:
+  display_name: "Helm Chart Builder"
+  short_description: "Разработка и настройка Helm charts"
+
 policy:
   allow_implicit_invocation: false

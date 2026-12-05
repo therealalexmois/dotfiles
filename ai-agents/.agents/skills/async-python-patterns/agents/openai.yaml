@@ -1,0 +1,3 @@
+interface:
+  display_name: "Async Python Patterns"
+  short_description: "Асинхронные операции и конкурентность в Python"

@@ -1,2 +1,6 @@
+interface:
+  display_name: "Context Fundamentals"
+  short_description: "Основы контекстного инжиниринга"
+
 policy:
   allow_implicit_invocation: false

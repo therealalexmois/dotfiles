@@ -1,0 +1,3 @@
+interface:
+  display_name: "Python Error Handling"
+  short_description: "Валидация и обработка ошибок в Python"

@@ -1,2 +1,6 @@
+interface:
+  display_name: "BDI Mental States"
+  short_description: "Моделирование убеждений и намерений агентов"
+
 policy:
   allow_implicit_invocation: false

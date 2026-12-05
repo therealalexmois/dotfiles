@@ -1,2 +1,6 @@
+interface:
+  display_name: "Yandex Metrica"
+  short_description: "Аналитика, отчеты и цели Яндекс Метрики"
+
 policy:
   allow_implicit_invocation: false

@@ -1,2 +1,6 @@
+interface:
+  display_name: "GitHub Actions Documentation"
+  short_description: "Документация и настройка GitHub Actions"
+
 policy:
   allow_implicit_invocation: false

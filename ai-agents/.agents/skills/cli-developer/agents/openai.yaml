@@ -1,2 +1,6 @@
+interface:
+  display_name: "CLI Developer"
+  short_description: "Разработка интерфейсов командной строки"
+
 policy:
   allow_implicit_invocation: false

@@ -1,2 +1,6 @@
+interface:
+  display_name: "Project Development"
+  short_description: "Проектирование систем и проектов на основе LLM"
+
 policy:
   allow_implicit_invocation: false

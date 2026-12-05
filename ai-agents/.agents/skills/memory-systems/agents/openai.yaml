@@ -1,2 +1,6 @@
+interface:
+  display_name: "Memory Systems"
+  short_description: "Проектирование систем памяти AI-агентов"
+
 policy:
   allow_implicit_invocation: false

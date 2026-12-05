@@ -1,2 +1,6 @@
+interface:
+  display_name: "Latent Briefing"
+  short_description: "Передача контекста между AI-агентами"
+
 policy:
   allow_implicit_invocation: false

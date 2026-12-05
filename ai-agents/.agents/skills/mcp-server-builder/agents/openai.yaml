@@ -1,2 +1,6 @@
+interface:
+  display_name: "MCP Server Builder"
+  short_description: "Создание MCP-серверов из OpenAPI"
+
 policy:
   allow_implicit_invocation: false

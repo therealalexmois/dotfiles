@@ -1,2 +1,6 @@
+interface:
+  display_name: "Autoresearch Agent"
+  short_description: "Итеративная оптимизация файла по метрикам"
+
 policy:
   allow_implicit_invocation: false

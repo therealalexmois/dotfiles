@@ -1,0 +1,3 @@
+interface:
+  display_name: "Agent Instruction"
+  short_description: "Создание и ревью инструкций AI-агентов"

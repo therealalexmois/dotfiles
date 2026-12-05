@@ -1,2 +1,6 @@
+interface:
+  display_name: "Advanced Evaluation"
+  short_description: "Оценка LLM, калибровка и сравнение ответов"
+
 policy:
   allow_implicit_invocation: false

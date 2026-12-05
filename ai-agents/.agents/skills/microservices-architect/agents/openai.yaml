@@ -1,2 +1,6 @@
+interface:
+  display_name: "Microservices Architect"
+  short_description: "Проектирование архитектуры микросервисов"
+
 policy:
   allow_implicit_invocation: false

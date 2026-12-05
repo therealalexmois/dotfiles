@@ -1,2 +1,6 @@
+interface:
+  display_name: "Redis Best Practices"
+  short_description: "Ревью использования Redis и его конфигурации"
+
 policy:
   allow_implicit_invocation: false

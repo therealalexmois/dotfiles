@@ -1,2 +1,6 @@
+interface:
+  display_name: "Python Testing Patterns"
+  short_description: "Стратегии тестирования Python с pytest"
+
 policy:
   allow_implicit_invocation: false

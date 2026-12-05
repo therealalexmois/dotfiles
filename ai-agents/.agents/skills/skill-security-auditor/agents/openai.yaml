@@ -1,2 +1,6 @@
+interface:
+  display_name: "Skill Security Auditor"
+  short_description: "Проверка безопасности skills перед установкой"
+
 policy:
   allow_implicit_invocation: false

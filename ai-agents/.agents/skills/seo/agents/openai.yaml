@@ -1,2 +1,6 @@
+interface:
+  display_name: "SEO"
+  short_description: "Оптимизация видимости сайта в поиске"
+
 policy:
   allow_implicit_invocation: false

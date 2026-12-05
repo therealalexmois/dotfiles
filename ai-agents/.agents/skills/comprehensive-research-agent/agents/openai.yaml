@@ -1,2 +1,6 @@
+interface:
+  display_name: "Comprehensive Research"
+  short_description: "Исследования с проверкой источников и выводов"
+
 policy:
   allow_implicit_invocation: false

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Python Configuration"
+  short_description: "Управление конфигурацией приложений Python"

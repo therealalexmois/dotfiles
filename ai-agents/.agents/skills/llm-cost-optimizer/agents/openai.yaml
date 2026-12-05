@@ -1,2 +1,6 @@
+interface:
+  display_name: "LLM Cost Optimizer"
+  short_description: "Оптимизация затрат на модели и токены"
+
 policy:
   allow_implicit_invocation: false

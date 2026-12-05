@@ -1,0 +1,3 @@
+interface:
+  display_name: "Error Handling Patterns"
+  short_description: "Паттерны обработки ошибок и отказов"

@@ -1,2 +1,6 @@
+interface:
+  display_name: "Context Compression"
+  short_description: "Сжатие контекста и подготовка резюме сессий"
+
 policy:
   allow_implicit_invocation: false

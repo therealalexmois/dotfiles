@@ -1,0 +1,3 @@
+interface:
+  display_name: "uv Package Manager"
+  short_description: "Управление Python-зависимостями через uv"

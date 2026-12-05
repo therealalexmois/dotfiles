@@ -1,2 +1,6 @@
+interface:
+  display_name: "Performance Profiler"
+  short_description: "Профилирование и поиск узких мест приложений"
+
 policy:
   allow_implicit_invocation: false
