@@ -401,6 +401,8 @@ skill's `disable-model-invocation` frontmatter; neither value guarantees runtime
 | design one agent tool's schema, description, or error contract | `tool-design` | manual |
 | observability, SLO, metrics | `observability-designer` | manual |
 | chaos experiments, fault injection, game days, blast radius | `chaos-engineering` | manual |
+| review code smells and assess refactoring options | `code-smell-review` | yes |
+| design, review, or implement feature flags in Python | `feature-flags` | yes |
 | improve code architecture | `improve-codebase-architecture` | manual |
 | microservices, monolith decomposition, bounded contexts, DDD | `microservices-architect` | manual |
 | build a CLI tool: arg parsing, shell completions, terminal UX | `cli-developer` | manual |

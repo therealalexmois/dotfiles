@@ -14,3 +14,7 @@ codebase-onboarding
 find-skills
 github-actions-docs
 skill-tester
+
+# Local ZIP imports. Archive contents and repository history identify no upstream skill.
+code-smell-review
+feature-flags

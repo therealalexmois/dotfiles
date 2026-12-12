@@ -220,6 +220,16 @@
   }
  },
  {
+  "skill": "code-smell-review",
+  "verdict": "PASS",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "info": 0,
+   "total": 0
+  }
+ },
+ {
   "skill": "codebase-onboarding",
   "verdict": "PASS",
   "counts": {
@@ -401,6 +411,16 @@
  },
  {
   "skill": "fastapi-python",
+  "verdict": "PASS",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "info": 0,
+   "total": 0
+  }
+ },
+ {
+  "skill": "feature-flags",
   "verdict": "PASS",
   "counts": {
    "critical": 0,

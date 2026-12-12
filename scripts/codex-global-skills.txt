@@ -21,6 +21,7 @@ chaos-engineering
 ci-cd-pipeline-builder
 claude-coach
 cli-developer
+code-smell-review
 codebase-onboarding
 comprehensive-research-agent
 context-compression
@@ -40,6 +41,7 @@ excalidraw-diagram
 executing-plans
 failure-handling-patterns
 fastapi-python
+feature-flags
 filesystem-context
 find-skills
 git-worktree

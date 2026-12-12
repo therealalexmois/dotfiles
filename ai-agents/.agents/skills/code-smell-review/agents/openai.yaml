@@ -1,0 +1,13 @@
+interface:
+  display_name: Code Smell Review
+  short_description: Review code smells and refactoring confidence
+  default_prompt: Use $code-smell-review to review the specified merge request, file,
+    or module for code smells.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - atlas
+  allow_implicit_invocation: true

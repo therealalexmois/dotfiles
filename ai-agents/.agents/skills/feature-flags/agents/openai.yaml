@@ -1,0 +1,13 @@
+interface:
+  display_name: Feature Flags · Python
+  short_description: Проектирование и ревью фича-флагов в Python
+  default_prompt: Используй $feature-flags для ревью флага в указанном модуле и обоснуй
+    самый простой подход.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - atlas
+  allow_implicit_invocation: true
