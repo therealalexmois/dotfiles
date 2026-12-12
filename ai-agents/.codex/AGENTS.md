@@ -13,6 +13,7 @@
 - Report material uncertainty and unresolved risks. For delivery, give the outcome, changed files, and validation, including failed and skipped checks.
 - Use `е` instead of `ё` in Russian. Avoid em dashes and use emoji only on request.
 - Preserve exact identifiers and established terms from code, official docs and the target team's engineering prose. Follow the target glossary. Explain unfamiliar terms in plain Russian on first use, then keep the original form.
+- In Russian technical prose, prefer established English engineering terms in their original spelling over translations and transliterations. Apply this when writing and editing chat responses, MR titles and descriptions, reviews, RFCs and documentation. Use skills, tools, tool calls, runtime, workflow and feature flags. Keep the surrounding prose in natural Russian and follow explicit project glossaries.
 - Give each paragraph one main point and keep conditions next to the actions they govern.
 - Ground project explanations in actual code and state. Mark invented examples as illustrative.
 
