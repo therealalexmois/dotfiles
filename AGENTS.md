@@ -37,6 +37,7 @@ These tools read the repository directly:
 | `mise/config.toml` | Runtime pins and global `npm:` CLIs, preserved across Node upgrades. |
 | `nvim/` | AstroNvim specs, Lua helpers, and lockfile. No `~/.config/nvim` symlink. A launcher without shell XDG variables falls back to an empty directory. |
 | `tmux/` | Config loaded through tmux 3.1+ XDG support. TPM checkouts are ignored. |
+| `uv/uv.toml` | Sets `system-certs = true` so uv trusts the corporate root CA from the macOS keychain. Without it uv fails on PyPI with `UnknownIssuer`. |
 | `zsh/` | Tracked `.zshrc`, `.zprofile`, `.zshenv`, and `bootstrap.zsh`. Bootstrap also links `.zshrc`/`.zprofile` into `$HOME` for tools such as Oh My Zsh that require literal home paths. |
 | `starship.toml` | Loaded through `$STARSHIP_CONFIG`. |
 

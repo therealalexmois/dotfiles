@@ -11,7 +11,7 @@ flowchart TD
     E --> X["XDG_CONFIG_HOME = ~/.dotfiles"]
     X --> N["nvim/"]
     X --> T["tmux/"]
-    X --> O["atuin/, git/, mise/, lazydocker/"]
+    X --> O["atuin/, git/, mise/, lazydocker/, uv/"]
     E --> S["STARSHIP_CONFIG: starship.toml"]
     A["Alacritty: macOS GUI launch"] --> C["~/.config/alacritty: Stow link"]
     I["AI CLI installer"] --> K["Codex and Claude config: Stow links"]
