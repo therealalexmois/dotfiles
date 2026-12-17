@@ -1,0 +1,4 @@
+# Trust the platform certificate store instead of the bundled Mozilla roots.
+# The corporate network re-signs TLS traffic with a private root CA that lives in the
+# macOS keychain; without this uv fails on PyPI with `invalid peer certificate: UnknownIssuer`.
+system-certs = true
