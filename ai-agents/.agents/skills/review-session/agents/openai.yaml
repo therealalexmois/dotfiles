@@ -1,5 +1,5 @@
 interface:
-  display_name: Разбор сессии
+  display_name: Session Review
   short_description: Проверенные проблемы и удачные приемы из сессии
   default_prompt: Используй $review-session, чтобы разобрать текущую рабочую сессию.
   icon_small: assets/icon.svg
