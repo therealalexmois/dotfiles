@@ -1,5 +1,5 @@
 interface:
-  display_name: Инженерная самопрезентация
+  display_name: Engineering Self-Presentation
   short_description: Доказательная самооценка и самопрезентация инженера
   default_prompt: Используй $build-engineering-self-presentation, чтобы подготовить
     мою самопрезентацию за выбранный период с конкретными результатами и личным вкладом.
