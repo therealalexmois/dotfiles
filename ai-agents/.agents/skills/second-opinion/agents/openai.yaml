@@ -1,0 +1,4 @@
+interface:
+  display_name: "Second Opinion"
+  short_description: "Независимая проверка аргументации готового текста"
+  default_prompt: "Используй $second-opinion для проверки выводов и контраргументов к этому черновику."

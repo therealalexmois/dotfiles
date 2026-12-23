@@ -90,6 +90,7 @@ redis-best-practices
 review-openspec-change
 review-session
 runbook-generator
+second-opinion
 security-guidance
 select-reasoning-effort
 six-thinking-hats

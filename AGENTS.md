@@ -376,6 +376,7 @@ skill's `disable-model-invocation` frontmatter; neither value guarantees runtime
 | --- | --- | --- |
 | write, edit, or review Russian work messages, technical docs, RFCs, ADRs, or product copy | `authoring` | yes |
 | write or edit text in Alex's style when explicitly requested | `authoring` with `references/alex-style.md` | yes |
+| get an independent critique of a finished argument on request or through an owning workflow | `second-opinion` | yes |
 | extract the user's own ideas from rambling speech, transcripts, or raw notes | `distill-thoughts` | yes |
 | write a plan or design document | `writing-plans` | yes |
 | Python code, docstrings, tests | `python-code-style` | yes |
